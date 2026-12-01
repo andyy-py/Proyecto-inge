@@ -126,9 +126,9 @@ Para determinar el volumen requerido dentro de las cavidades del contramolde:
 
 ### 2.2 Preparación del Silicón y Catalizado
 Para obtener la flexibilidad adecuada y evitar imperfecciones por viscosidad:
-1. **Base de Silicón:** Se utilizó caucho de silicón que equivalía al **80%** del volumen total calculado.
-2. **Diluyente:** Se añadió un **20% de diluyente para silicón** para reducir la viscosidad de la mezcla, permitiendo que el material fluya por todos los detalles del contramolde y libere atrapamientos de aire fácilmente.
-3. **Catalización:** Una vez homogenizada la mezcla sin presencia de burbujas visibles, se integró el catalizador a la proporción indicada por el fabricante para activar la vulcanización. <br>
+*1. **Base de Silicón:** Se utilizó caucho de silicón que equivalía al **80%** del volumen total calculado.
+*2. **Diluyente:** Se añadió un **20% de diluyente para silicón** para reducir la viscosidad de la mezcla, permitiendo que el material fluya por todos los detalles del contramolde y libere atrapamientos de aire fácilmente.
+*3. **Catalización:** Una vez homogenizada la mezcla sin presencia de burbujas visibles, se integró el catalizador a la proporción indicada por el fabricante para activar la vulcanización. <br>
 
 **Materiales** <br>
 ![Silicon](./img_moldes/molde/silicon.jpeg){ width=35% }
