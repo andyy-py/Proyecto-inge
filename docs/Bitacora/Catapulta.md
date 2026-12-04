@@ -69,6 +69,6 @@ Durante las etapas de fabricación y pruebas de funcionamiento se presentaron do
 
 Con las piezas reforzadas e impresas correctamente, se procedió al armado completo de la catapulta, verificando el libre movimiento del brazo lanzador, la firmeza de los soportes laterales y la correcta absorción de impacto por parte del tope.
 
-![Catapulta armada 1](./img_catapulta/armada.jpeg){ width=35% }
+![Catapulta armada](./img_catapulta/armada.jpeg){ width=35% }
 
 [**Descargar Archivos de la Catapulta (.ZIP)**](./ZIPS/Catapulta.zip)
