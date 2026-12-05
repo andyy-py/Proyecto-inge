@@ -1,0 +1,1149 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Curso de Proyecto de Ingeniería I  — IBERO Puebla">
+      
+      
+      
+      
+        <link rel="prev" href="../Metal/">
+      
+      
+        <link rel="next" href="../Catapulta/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Escaner - Proyecto de Ingeniería I</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.5.2/css/all.css">
+    
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#escaneo-3d-de-bustos-e-impresion-de-alta-resolucion" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Proyecto de Ingeniería I" class="md-header__button md-logo" aria-label="Proyecto de Ingeniería I" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Proyecto de Ingeniería I
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Escaner
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Proyecto de Ingeniería I" class="md-nav__button md-logo" aria-label="Proyecto de Ingeniería I" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Proyecto de Ingeniería I
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bitacora
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bitacora
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Solid1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicios en SolidWorks
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Explanada1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Soldadura, Corte y Pulido
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Solid2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Diseño de Ensambles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Laser/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cortadora Láser
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Carrito/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carrito F1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Explanada2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mediciones y Maquinas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Osito/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Osito 3D con Uniones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CNC/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Maquina de CNC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Molde/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Figura de Patito
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Metal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Patito en Metal
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Escaner
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Escaner
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-adquisicion-y-escaneo-3d" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Adquisición y Escaneo 3D
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Adquisición y Escaneo 3D">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-configuracion-inicial-y-protocolo-de-captura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Configuración Inicial y Protocolo de Captura
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-procesamiento-de-nube-de-puntos-y-malla" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Procesamiento de Nube de Puntos y Malla
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Procesamiento de Nube de Puntos y Malla">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-etapa-1-fusion-point-cloud-fusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Etapa 1: Fusión (Point Cloud Fusion)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-etapa-2-generacion-y-optimizacion-de-malla-meshing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Etapa 2: Generación y Optimización de Malla (Meshing)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-acondicionamiento-y-ensamblaje-en-bambu-lab-studio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Acondicionamiento y Ensamblaje en Bambu Lab Studio
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Acondicionamiento y Ensamblaje en Bambu Lab Studio">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-combinacion-y-ajuste-dimensional" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Combinación y Ajuste Dimensional
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-ensamblaje-por-caras-y-generacion-de-soportes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Ensamblaje por Caras y Generación de Soportes
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-impresion-3d-y-comparativa-de-boquillas-04-mm-vs-02-mm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Impresión 3D y Comparativa de Boquillas (0.4 mm vs. 0.2 mm)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Impresión 3D y Comparativa de Boquillas (0.4 mm vs. 0.2 mm)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-prueba-inicial-con-boquilla-de-04-mm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Prueba Inicial con Boquilla de 0.4 mm
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-impresion-definitiva-con-boquilla-de-02-mm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 Impresión Definitiva con Boquilla de 0.2 mm
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Catapulta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Catapulta
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-adquisicion-y-escaneo-3d" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Adquisición y Escaneo 3D
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Adquisición y Escaneo 3D">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-configuracion-inicial-y-protocolo-de-captura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Configuración Inicial y Protocolo de Captura
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-procesamiento-de-nube-de-puntos-y-malla" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Procesamiento de Nube de Puntos y Malla
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Procesamiento de Nube de Puntos y Malla">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-etapa-1-fusion-point-cloud-fusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Etapa 1: Fusión (Point Cloud Fusion)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-etapa-2-generacion-y-optimizacion-de-malla-meshing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Etapa 2: Generación y Optimización de Malla (Meshing)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-acondicionamiento-y-ensamblaje-en-bambu-lab-studio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Acondicionamiento y Ensamblaje en Bambu Lab Studio
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Acondicionamiento y Ensamblaje en Bambu Lab Studio">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-combinacion-y-ajuste-dimensional" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Combinación y Ajuste Dimensional
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-ensamblaje-por-caras-y-generacion-de-soportes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Ensamblaje por Caras y Generación de Soportes
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-impresion-3d-y-comparativa-de-boquillas-04-mm-vs-02-mm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Impresión 3D y Comparativa de Boquillas (0.4 mm vs. 0.2 mm)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Impresión 3D y Comparativa de Boquillas (0.4 mm vs. 0.2 mm)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-prueba-inicial-con-boquilla-de-04-mm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Prueba Inicial con Boquilla de 0.4 mm
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-impresion-definitiva-con-boquilla-de-02-mm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 Impresión Definitiva con Boquilla de 0.2 mm
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="escaneo-3d-de-bustos-e-impresion-de-alta-resolucion">Escaneo 3D de Bustos e Impresión de Alta Resolución</h1>
+<h2 id="1-adquisicion-y-escaneo-3d">1. Adquisición y Escaneo 3D</h2>
+<h3 id="11-configuracion-inicial-y-protocolo-de-captura">1.1 Configuración Inicial y Protocolo de Captura</h3>
+<p>El punto de partida fue la digitalización tridimensional de los ocho integrantes del equipo utilizando el escáner proporcionado en clase y el software <strong>RealityScan / Creality Scan</strong></p>
+<ol>
+<li><strong>Inicialización del Proyecto:</strong> Se conectó el escáner al equipo de cómputo y se generó un <strong>Nuevo Proyecto</strong> para cada integrante</li>
+<li><strong>Control de Distancia Óptima:</strong> Durante el recorrido alrededor del sujeto, se monitoreó constantemente el indicador visual de distancia en tiempo real para garantizar la captura de la nube de puntos sin pérdida de seguimiento (<em>tracking</em>):</li>
+<li><strong>Azul:</strong> Sensor demasiado cerca de la superficie</li>
+<li><strong>Verde:</strong> Distancia óptima de trabajo; captura continua y estable</li>
+<li><strong>Amarillo / Rojo:</strong> Sensor demasiado lejos; provoca pérdida de precisión y que el escáner se trabe</li>
+</ol>
+<blockquote>
+<p><strong>Nota de Aclaración:</strong> En los momentos en que el escáner se alejaba demasiado y perdía el rastro, fue necesario regresar el sensor hacia una zona previamente capturada para que el sistema reubicara la geometría y permitiera continuar sobre el mismo escaneo sin duplicar capas</p>
+</blockquote>
+<p><img alt="Proceso de escaneo" src="../img_escaner/escaneo_proceso.jpeg" width="35%" /> <br></p>
+<p><a href="../img_escaner/escaneo_video.mp4"><em>Proceso de escaneo 3D</em></a> <br></p>
+<hr />
+<h2 id="2-procesamiento-de-nube-de-puntos-y-malla">2. Procesamiento de Nube de Puntos y Malla</h2>
+<p>Una vez finalizada la captura en crudo (<em>Raw</em>) de los ocho bustos, se procesaron los archivos dentro del software de escaneo mediante dos etapas secuenciales para depurar el ruido ambiental y construir una superficie sólida</p>
+<h3 id="21-etapa-1-fusion-point-cloud-fusion">2.1 Etapa 1: Fusión (Point Cloud Fusion)</h3>
+<p>Para consolidar los cuadros capturados y reducir el peso computacional del modelo, se aplicaron los siguientes parámetros: <br>
+- <strong>Resolución:</strong> <strong>0.5 mm</strong> (promedia los <strong>13,175 marcos</strong> capturados, conservando el detalle facial y reduciendo el peso del archivo) <br>
+- <strong>Eliminación de ruido:</strong> <strong>50%</strong> (limpia los puntos sueltos de color naranja generados alrededor del cabello y el pecho) <br>
+- Se ejecutó <strong>Aplicar</strong> para consolidar la nube de puntos fusionada</p>
+<h3 id="22-etapa-2-generacion-y-optimizacion-de-malla-meshing">2.2 Etapa 2: Generación y Optimización de Malla (Meshing)</h3>
+<p>Posteriormente, la nube fusionada se convirtió en una malla poligonal configurando los siguientes valores: <br>
+- <strong>Triángulos:</strong> <strong>0.2M</strong> (equilibrio entre definición de rasgos y fluidez de procesamiento) <br>
+- <strong>Suavizado de malla:</strong> <strong>Medio</strong> (disimula la textura rugosa de la ropa sin borrar los rasgos del rostro) <br>
+- <strong>Suavizado de límites:</strong> <strong>Medio</strong> <br>
+- <strong>Quitar piezas aisladas:</strong> <strong>5%</strong> (elimina fragmentos flotantes residuales) <br>
+- <strong>Rellenar agujeros pequeños:</strong> <strong>ON</strong> con perímetro configurado en <strong>35</strong> o <strong>40</strong> (cierra perforaciones en zonas de difícil acceso óptico) <br>
+- <strong>Totalmente cerrado:</strong> <strong>OFF</strong> <br></p>
+<p><img alt="Escaneo Crudo" src="../img_escaner/crudo.png" width="35%" />
+<img alt="Modelo Fusionado" src="../img_escaner/fusion.png" width="35%" />
+<img alt="Malla Final" src="../img_escaner/malla.png" width="35%" /></p>
+<hr />
+<h2 id="3-acondicionamiento-y-ensamblaje-en-bambu-lab-studio">3. Acondicionamiento y Ensamblaje en Bambu Lab Studio</h2>
+<p>Debido a la alta densidad poligonal de las mallas resultantes (0.2M de triángulos), importar los escaneos en software CAD como SolidWorks provocaba tiempos de carga excesivos y bloqueos del programa. Para conservar la calidad original sin decimar la geometría, se exportaron directamente a <strong>Bambu Lab Studio</strong></p>
+<h3 id="31-combinacion-y-ajuste-dimensional">3.1 Combinación y Ajuste Dimensional</h3>
+<ol>
+<li><strong>Combinación de Cuerpos:</strong> Se importaron tanto la base (pedestal) como el escaneo del busto y se utilizó la herramienta <strong>Combinar</strong> para agrupar ambos componentes y manipularlos en conjunto</li>
+<li><strong>Posicionamiento y Escala:</strong> Se ajustó la altura de la cabeza a <strong>50</strong> para centrarla adecuadamente y lograr una proporción equilibrada respecto a la base</li>
+</ol>
+<h3 id="32-ensamblaje-por-caras-y-generacion-de-soportes">3.2 Ensamblaje por Caras y Generación de Soportes</h3>
+<ol>
+<li><strong>Alineación Exacta (<em>Assemble</em>):</strong> Mediante la herramienta <strong>Ensamblar</strong>, se seleccionó la cara superior de la base donde se montaría la figura y posteriormente la cara inferior del busto escaneado, logrando un acople directo y nivelado</li>
+<li><strong>Soportes:</strong> Se ajustó la posición final y se habilitaron soportes estructurales para sostener los voladizos pronunciados del rostro (mentón, nariz y orejas)</li>
+</ol>
+<p><img alt="Modelos antes del ensamble" src="../img_escaner/antes.png" width="35%" />
+<img alt="Ensamblaje final" src="../img_escaner/armado.png" width="35%" /></p>
+<hr />
+<h2 id="4-impresion-3d-y-comparativa-de-boquillas-04-mm-vs-02-mm">4. Impresión 3D y Comparativa de Boquillas (0.4 mm vs. 0.2 mm)</h2>
+<h3 id="41-prueba-inicial-con-boquilla-de-04-mm">4.1 Prueba Inicial con Boquilla de 0.4 mm</h3>
+<p>Se realizó una primera impresión de prueba utilizando una boquilla estándar de <strong>0.4 mm</strong> para validar el comportamiento de los soportes y las proporciones del ensamble. Si bien la pieza se fabricó en menor tiempo, las líneas de capa resultaron notorias sobre las facciones del rostro</p>
+<h3 id="42-impresion-definitiva-con-boquilla-de-02-mm">4.2 Impresión Definitiva con Boquilla de 0.2 mm</h3>
+<p>Para maximizar el detalle superficial del escaneo, la fabricación final se ejecutó con una boquilla de <strong>0.2 mm</strong>. Aunque el tiempo de impresión aumentó considerablemente respecto a la boquilla de 0.4 mm, el acabado superficial resultó notablemente superior, definiendo con claridad los rasgos faciales y reduciendo el escalonado entre capas</p>
+<p><strong>Comparativa de Resultados</strong> <br>
+<img alt="Impresion boquillas" src="../img_escaner/boquillas.png" width="35%" />
+<br></p>
+<blockquote>
+<p><strong>Nota de Aclaración:</strong> El archivo ZIP no se adjunta debido a que excede el tamaño máximo permitido</p>
+</blockquote>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["content.code.copy", "content.tooltips", "navigation.sections"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
