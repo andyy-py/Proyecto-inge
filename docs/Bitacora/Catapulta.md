@@ -34,7 +34,7 @@ Los archivos `.STL` se importaron en **Bambu Studio** para configurar las dimens
 
 ## 3. Proceso de Fabricación (Impresión 3D)
 
-La manufactura aditiva se llevó a cabo mediante impresión FDM en equipos **Bambu Lab**, ejecutando las distintas tandas previamente configuradas.
+Las piezas se imprimieron en 3D (con filamento) en impresoras Bambu Lab, siguiendo los lotes que ya estaban configurados.
 
 ![Impresión en proceso 1](./img_catapulta/imprimiendo_1.jpeg){ width=35% }
 ![Impresión en proceso 2](./img_catapulta/imprimiendo_2.jpeg){ width=35% }
@@ -70,5 +70,11 @@ Durante las etapas de fabricación y pruebas de funcionamiento se presentaron do
 Con las piezas reforzadas e impresas correctamente, se procedió al armado completo de la catapulta, verificando el libre movimiento del brazo lanzador, la firmeza de los soportes laterales y la correcta absorción de impacto por parte del tope.
 
 ![Catapulta armada](./img_catapulta/armada.jpeg){ width=35% }
+
+## Entrega Final
+![Fin](./img_catapulta/fin.jpeg){ width=35% } <br>
+
+[*Prueba de distancia*](./img_catapulta/distancia.mp4) <br>
+[*Guerrita con catapultas*](./img_catapulta/guerrita.mp4) <br>
 
 [**Descargar Archivos de la Catapulta (.ZIP)**](./ZIPS/Catapulta.zip)
